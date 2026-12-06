@@ -22,6 +22,7 @@ The main steps in the notebook are:
 - `Aditya_Mohanty.Project_3.ipynb` - the main notebook with all the code, explanations and outputs
 - `keywords_data.csv` - the dataset (article titles and their keywords)
 - `Project_3_Report.pdf` - one page report explaining the results
+- `data/keywords_data.csv` - one csv file containing the dataset.
 
 ## How to run
 Put all the files in the same folder, open the notebook in Jupyter and run all the cells from top to bottom. The libraries needed are pandas, networkx and matplotlib.
